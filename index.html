@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261214c">
 </head>
 <body>
 <header class="top">
@@ -24,14 +24,13 @@
     <div class="wrap hgrid">
       <div class="htext">
         <h1>Träningslägret inför Djävulens spel.</h1>
-        <p class="lead">Tjugo övningar som tränar allt en deltagare behöver: minne, huvudräkning, logik, blick, strategi och bluff. Allt slumpas varje gång, så du tränar förmågan och inte ett mönster. Varje övning körs som en match mot datorn. Den med lägst poäng åker ut, och lika poäng avgörs i förlängning.</p>
+        <p class="lead">Välj svårighetsgrad och sedan ett av de tjugo spelen. Reglerna förklaras innan varje match, och allt slumpas varje gång så att du tränar förmågan och inte ett mönster.</p>
+        <p class="step"><b>1</b> Välj svårighetsgrad</p>
         <div class="lvl" role="radiogroup" aria-label="Svårighetsgrad">
-          <span>Motståndare:</span>
-          <button data-l="latt" role="radio">Lätt</button>
-          <button data-l="normal" role="radio">Normal</button>
-          <button data-l="djavulsk" role="radio">Djävulsk</button>
+          <button data-l="latt" role="radio">Lätt<small>Djävulen slarvar ibland</small></button>
+          <button data-l="normal" role="radio">Normal<small>Jämn motståndare</small></button>
+          <button data-l="djavulsk" role="radio">Djävulsk<small>Så svårt det går</small></button>
         </div>
-        <div class="actions hact"><button class="btn" id="rndbtn">Slumpa ett träningsspel</button><a class="btn ghost" href="#regler">Alla regler</a><a class="btn ghost" href="#hur">Så tränar du</a></div>
       </div>
       <svg class="emblem" viewBox="0 0 400 400" aria-hidden="true">
         <defs>
@@ -50,31 +49,12 @@
   </div>
 
   <div class="wrap">
-    <div class="sechead"><h2 class="sec">Träningsprogrammet</h2><div class="chips" id="chips" role="tablist" aria-label="Filtrera på färdighet"></div></div>
-    <div class="cards" id="cards"></div>
+    <div class="sechead"><p class="step"><b>2</b> Välj spel</p><div class="chips" id="chips" role="tablist" aria-label="Filtrera på färdighet"></div></div>
+    <div class="gtiles" id="cards"></div>
   </div>
 
   <div class="wrap logg" id="logg"></div>
 
-  <div class="hur" id="hur">
-    <div class="wrap">
-      <h2 class="sec">Så tränar du</h2>
-      <div class="steps">
-        <div><b>1</b><h3>Kort pass varje dag</h3><p>20–30 minuter slår ett långt pass i veckan. Ta ett minnesspel, ett matte- eller logikspel och ett bluff- eller strategispel. Knappen "Slumpa" gör valet åt dig.</p></div>
-        <div><b>2</b><h3>Höj svårigheten</h3><p>Börja på Normal. När du överlever tre matcher av fyra i ett spel byter du till Djävulsk. Det är där marginalerna finns.</p></div>
-        <div><b>3</b><h3>Läs reglerna en gång</h3><p>I programmet får man långa, helt nya regler och ska spela direkt. Läs regeltexten i spelet en gång och kör, i stället för att plugga.</p></div>
-        <div><b>4</b><h3>Gå igenom efteråt</h3><p>Efter varje runda visas facit: vilka Hap som fanns, hur stor risken var i 21, vilken regel matrisen följde. Lägg tio sekunder på att förstå varför.</p></div>
-        <div><b>5</b><h3>Spela mot människor</h3><p>Allianser, förhandling och att läsa ansikten går inte att träna mot en dator. Spela Lögnartärning, Svart & Vitt och Indiansk poker på riktigt med familj och vänner.</p></div>
-      </div>
-    </div>
-  </div>
-  <div class="regw" id="regler">
-    <div class="wrap">
-      <h2 class="sec">Regler för alla spel</h2>
-      <p class="lead">Samma genomgång visas innan varje match och finns under "Regler" medan du spelar.</p>
-      <div id="reglist"></div>
-    </div>
-  </div>
 </section>
 
 <section id="play" hidden></section>
@@ -82,29 +62,29 @@
 
 <footer><div class="wrap">Ett fanprojekt med egna spel, inspirerat av koreanska strategi-gameshows. Allt sparas bara i din webbläsare. Flaggor: <a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT).</div></footer>
 
-<script src="js/core.js"></script>
-<script src="js/flagdata.js"></script>
-<script src="js/flaggor.js"></script>
-<script src="js/skillnad.js"></script>
-<script src="js/poker.js"></script>
-<script src="js/sekvens.js"></script>
-<script src="js/rektanglar.js"></script>
-<script src="js/blixt.js"></script>
-<script src="js/magisk.js"></script>
-<script src="js/ekvation.js"></script>
-<script src="js/rotation.js"></script>
-<script src="js/omok.js"></script>
-<script src="js/svartvitt.js"></script>
-<script src="js/hapgyul.js"></script>
-<script src="js/indianpoker.js"></script>
-<script src="js/liarsdice.js"></script>
-<script src="js/tretton.js"></script>
-<script src="js/tjugoett.js"></script>
-<script src="js/auktion.js"></script>
-<script src="js/farglank.js"></script>
-<script src="js/iqtest.js"></script>
-<script src="js/kod.js"></script>
-<script src="js/regler.js"></script>
-<script src="js/app.js"></script>
+<script src="js/core.js?v=20261214c"></script>
+<script src="js/flagdata.js?v=20261214c"></script>
+<script src="js/flaggor.js?v=20261214c"></script>
+<script src="js/skillnad.js?v=20261214c"></script>
+<script src="js/poker.js?v=20261214c"></script>
+<script src="js/sekvens.js?v=20261214c"></script>
+<script src="js/rektanglar.js?v=20261214c"></script>
+<script src="js/blixt.js?v=20261214c"></script>
+<script src="js/magisk.js?v=20261214c"></script>
+<script src="js/ekvation.js?v=20261214c"></script>
+<script src="js/rotation.js?v=20261214c"></script>
+<script src="js/omok.js?v=20261214c"></script>
+<script src="js/svartvitt.js?v=20261214c"></script>
+<script src="js/hapgyul.js?v=20261214c"></script>
+<script src="js/indianpoker.js?v=20261214c"></script>
+<script src="js/liarsdice.js?v=20261214c"></script>
+<script src="js/tretton.js?v=20261214c"></script>
+<script src="js/tjugoett.js?v=20261214c"></script>
+<script src="js/auktion.js?v=20261214c"></script>
+<script src="js/farglank.js?v=20261214c"></script>
+<script src="js/iqtest.js?v=20261214c"></script>
+<script src="js/kod.js?v=20261214c"></script>
+<script src="js/regler.js?v=20261214c"></script>
+<script src="js/app.js?v=20261214c"></script>
 </body>
 </html>

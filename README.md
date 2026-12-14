@@ -28,11 +28,14 @@ En fan-sida med egna minnes- och hjärnspel i stil med koreanska strategi-gamesh
 
 Lika poäng i botten avgörs med förlängning. Pieces, svårighetsgrad, statistik och träningslogg sparas i webbläsaren (localStorage).
 
-## Regler och träning
-- Före varje match visas en genomgång: steg för steg, poäng och ett tips. Reglerna finns också under "Regler" medan man spelar, och samlade på startsidan (`#regler`).
-- "Din utveckling" på startsidan visar hur ofta man klarar sig per färdighet och de senaste matcherna.
-- "Slumpa ett träningsspel" väljer ett spel åt dig.
-- Reglerna finns i `js/regler.js`.
+## Startsidan
+1. Välj svårighetsgrad (Lätt, Normal, Djävulsk).
+2. Välj ett spel bland rutorna. Reglerna förklaras innan matchen startar och finns under "Regler" medan man spelar.
+
+"Din utveckling" visar hur ofta man klarar sig per färdighet och de senaste matcherna. Reglerna finns i `js/regler.js`.
+
+## Uppdatera på GitHub
+Ladda alltid upp alla filer samtidigt (index.html, style.css och hela mappen js). Filerna har versionsnummer (`?v=...`) i index.html så att webbläsaren inte blandar gamla och nya filer.
 
 ## Kvalitetskontroll
 Alla spel är testade automatiskt: logik och slumpgeneratorer (tusentals fall), genomspelning med bot på alla svårighetsgrader, perfekt spel med facit (ska alltid ge full pott), en revisor som räknar om varje utfall i spelen med motståndare, och stresstest med hopp mellan spel mitt i rundor.

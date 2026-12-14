@@ -199,10 +199,9 @@ async function runMatch(key) {
       <h3 class="verdict ${survived ? 'win' : 'lose'}">${game.duel ? (survived ? 'Du besegrade Djävulen' : 'Djävulen vann') : (survived ? 'Du överlevde exilen' : 'Du är eliminerad')}</h3>
       <p>${game.duel ? `Ställning ${tot(me)}–${tot(players[1])}.` : `${fmt(tot(me))} poäng totalt, plats ${place} av ${players.length}. Utslagna: ${esc(out.map(p => p.name).join(', '))}.`}</p>
       <p>${survived ? 'Du får 1 Piece.' : 'Djävulen skrattar. Försök igen.'}</p>
-      <div class="actions"><button class="btn again">Spela igen</button><button class="btn ghost rnd">Slumpa nästa spel</button><a class="btn ghost" href="#">Startsidan</a></div>
+      <div class="actions"><button class="btn again">Spela igen</button><a class="btn ghost" href="#">Välj ett annat spel</a></div>
     </div>`;
     $('.again', el.stage).addEventListener('click', () => runMatch(key));
-    $('.rnd', el.stage).addEventListener('click', () => randomGame(key));
   } catch (e) {
     if (e instanceof Abort) return;
     console.error(e);
@@ -213,9 +212,3 @@ async function runMatch(key) {
 }
 
 function updatePieces() { const e = $('#pc'); if (e) e.textContent = store.get('pieces', 0); }
-
-// Slumpar ett annat spel (för träningspass)
-function randomGame(not) {
-  const keys = Object.keys(GAMES).filter(k => k !== not);
-  location.hash = keys[ri(keys.length)];
-}

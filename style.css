@@ -316,7 +316,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:
 .tjc{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
 .tjc .ipc{width:40px;font-size:20px;margin:0}
 .tjp{display:grid;justify-items:center;gap:8px;color:var(--mut)}
-.tjp div{display:flex;gap:6px}
+.tjp>div{display:flex;gap:6px}
 .tjp .ipc{width:48px;font-size:24px}
 
 /* auktionen */
@@ -411,3 +411,45 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:
 .lglist i{font-style:normal;font-weight:700}
 .intro .tag{justify-self:start}
 .regd .tag{align-self:center}
+
+/* startsida: steg, svårighet och spelrutor */
+.step{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin:0 0 10px}
+.step b{width:30px;height:30px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:15px;color:#fff}
+.lvl button{display:grid;justify-items:start;text-align:left;padding:10px 18px;border-radius:14px;min-width:150px}
+.lvl button small{font-size:12px;font-weight:600;opacity:.75}
+.sechead .step{margin:0}
+.gtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,168px),1fr));gap:14px;margin-bottom:48px}
+.gtile{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
+.gtile:hover,.gtile:focus-visible{transform:translateY(-3px);border-color:var(--red)}
+.glogo{aspect-ratio:4/3;background:#14070a;display:grid;place-items:center;overflow:hidden;pointer-events:none}
+.glogo>*{max-width:100%;max-height:100%}
+.glogo>svg{width:100%;height:100%}
+.gtxt{padding:10px 12px 12px;display:grid;gap:4px}
+.gtxt h3{font-size:17px;line-height:1.15}
+.gtxt small{color:var(--mut);font-size:12px}
+/* skala ner förhandsbilderna i de små rutorna */
+.glogo .fan img{width:40%}
+.glogo .pkp .pc{width:17%}
+.glogo .pc b{font-size:13px}.glogo .pc i{font-size:14px}
+.glogo .flp{font-size:22px}
+.glogo .ngrid{width:52%}.glogo .nc{font-size:11px;border-width:1px;border-radius:4px}.glogo .hl{outline-width:2px}
+.glogo .mgp{width:46%;gap:2px}.glogo .mgp span{font-size:10px;border-radius:3px}
+.glogo .eqp{width:86%;gap:2px}.glogo .eqp .t{font-size:11px;border-width:1px;border-radius:4px}
+.glogo .rtp span{font-size:22px}
+.glogo .omp{width:56%}
+.glogo .bwp{gap:4px}.glogo .bwt{width:22px;height:30px;font-size:12px;border-radius:4px}
+.glogo .hgp{width:52%;gap:3px}
+.glogo .ipp{gap:8px}.glogo .ipc{width:40px;font-size:20px;border-radius:6px}
+.glogo .ldp{font-size:26px;gap:3px}
+.glogo .trp{gap:8px;height:62%}.glogo .trp i{width:18px}.glogo .trp b{font-size:12px}
+.glogo .tjp{gap:4px;font-size:11px}.glogo .tjp .ipc{width:26px;font-size:13px;border-radius:4px}.glogo .d8{width:30px;height:30px;font-size:15px}
+.glogo .aup{gap:8px}.glogo .aup div{padding:6px 10px;font-size:11px;border-radius:8px}.glogo .aup b{font-size:24px}
+.glogo .flp svg,.glogo svg.flp{width:46%;height:auto}
+.glogo .mxp{width:44%;gap:2px}
+.glogo .kdp{gap:3px}.glogo .kdp span{width:24px;height:30px;font-size:16px;border-radius:5px}.glogo .kdp b{font-size:11px}
+@media(max-width:600px){.lvl button{min-width:0;flex:1}}
+.gtxt .tag{justify-self:start}
+.glogo>svg.omp{width:52%;height:auto}
+.glogo>svg.flp{width:44%;height:auto}
+.glogo .trp{height:84px}
+.glogo>svg.trsv{width:62%;height:auto}

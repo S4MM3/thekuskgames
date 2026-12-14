@@ -32,7 +32,7 @@ GAMES.tretton = {
   desc: 'Inspirerat av Heavy 13 från säsong 3. Lägg vikter på tre ställ utan att bli den som får ett ställ att nå 13. Du måste gissa vad de andra gör, och turordningen roterar.',
   rounds: 3, opponents: 3, eliminate: 1,
   rule: 'Fem drag per runda, vikterna 1–5 en gång var. Den som får ett ställ till 13 eller mer får −1. Bäst totalt är 0. Sämst åker ut.',
-  preview: () => `<div class="trp">${[[9, 0], [4, 1], [12, 2]].map(([v, c]) => `<div><i style="height:${v / 13 * 100}%;background:${T_COL[c][1]}"></i><b>${v}</b></div>`).join('')}</div>`,
+  preview: () => `<svg class="trsv" viewBox="0 0 120 90">${[[9, 0], [4, 1], [12, 2]].map(([v, c], i) => `<rect x="${12 + i * 36}" y="8" width="24" height="64" rx="4" fill="#0e0607"/><rect x="${12 + i * 36}" y="${72 - v / 13 * 64}" width="24" height="${v / 13 * 64}" rx="4" fill="${T_COL[c][1]}"/><text x="${24 + i * 36}" y="86" text-anchor="middle" font-size="11" font-weight="800" fill="#ecdfcb" font-family="Manrope,sans-serif">${v}</text>`).join('')}<line x1="8" y1="8" x2="112" y2="8" stroke="#e3242b" stroke-width="2" stroke-dasharray="4 3"/></svg>`,
 
   async round(ctx) {
     const players = [{ name: 'Du', me: true }, ...ctx.opps.map(o => ({ name: o.name }))];
