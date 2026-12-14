@@ -23,14 +23,15 @@
   <div class="hero">
     <div class="wrap hgrid">
       <div class="htext">
-        <h1>Välkommen till exilen.</h1>
-        <p class="lead">Minne, blick och nerver mot klockan. Spela mot datorns exilspelare. Den med lägst poäng efter tre rundor åker ut, och lika poäng avgörs i förlängning.</p>
+        <h1>Träningslägret inför Djävulens spel.</h1>
+        <p class="lead">Tjugo övningar som tränar allt en deltagare behöver: minne, huvudräkning, logik, blick, strategi och bluff. Allt slumpas varje gång, så du tränar förmågan och inte ett mönster. Varje övning körs som en match mot datorn. Den med lägst poäng åker ut, och lika poäng avgörs i förlängning.</p>
         <div class="lvl" role="radiogroup" aria-label="Svårighetsgrad">
           <span>Motståndare:</span>
           <button data-l="latt" role="radio">Lätt</button>
           <button data-l="normal" role="radio">Normal</button>
           <button data-l="djavulsk" role="radio">Djävulsk</button>
         </div>
+        <div class="actions hact"><button class="btn" id="rndbtn">Slumpa ett träningsspel</button><a class="btn ghost" href="#regler">Alla regler</a><a class="btn ghost" href="#hur">Så tränar du</a></div>
       </div>
       <svg class="emblem" viewBox="0 0 400 400" aria-hidden="true">
         <defs>
@@ -49,32 +50,29 @@
   </div>
 
   <div class="wrap">
-    <h2 class="sec">Exilmatcher</h2>
-    <div class="cards">
-      <a class="card" href="#flaggor">
-        <div class="prev" id="pv-flaggor"></div>
-        <div class="cbody">
-          <h3>Flaggorna</h3>
-          <p>Tio flaggor blinkar förbi, en per sekund, tre varv. Sedan visas 25 flaggor, och många av dem är förvillande lika. Markera fem rätt.</p>
-          <p class="stat" id="st-flaggor"></p>
-          <span class="btn">Spela</span>
-        </div>
-      </a>
-      <a class="card" href="#skillnad">
-        <div class="prev" id="pv-skillnad"></div>
-        <div class="cbody">
-          <h3>Fem förändringar</h3>
-          <p>Memorera djävulens hylla i två minuter. Bilden försvinner och kommer tillbaka ändrad. Du har en minut på dig att hitta upp till fem förändringar.</p>
-          <p class="stat" id="st-skillnad"></p>
-          <span class="btn">Spela</span>
-        </div>
-      </a>
-      <div class="card soon">
-        <div class="cbody">
-          <h3>Fler spel kommer</h3>
-          <p>Här hamnar nästa match. Varje spel är en egen fil i mappen <code>js/</code>, så det är lätt att lägga till fler.</p>
-        </div>
+    <div class="sechead"><h2 class="sec">Träningsprogrammet</h2><div class="chips" id="chips" role="tablist" aria-label="Filtrera på färdighet"></div></div>
+    <div class="cards" id="cards"></div>
+  </div>
+
+  <div class="wrap logg" id="logg"></div>
+
+  <div class="hur" id="hur">
+    <div class="wrap">
+      <h2 class="sec">Så tränar du</h2>
+      <div class="steps">
+        <div><b>1</b><h3>Kort pass varje dag</h3><p>20–30 minuter slår ett långt pass i veckan. Ta ett minnesspel, ett matte- eller logikspel och ett bluff- eller strategispel. Knappen "Slumpa" gör valet åt dig.</p></div>
+        <div><b>2</b><h3>Höj svårigheten</h3><p>Börja på Normal. När du överlever tre matcher av fyra i ett spel byter du till Djävulsk. Det är där marginalerna finns.</p></div>
+        <div><b>3</b><h3>Läs reglerna en gång</h3><p>I programmet får man långa, helt nya regler och ska spela direkt. Läs regeltexten i spelet en gång och kör, i stället för att plugga.</p></div>
+        <div><b>4</b><h3>Gå igenom efteråt</h3><p>Efter varje runda visas facit: vilka Hap som fanns, hur stor risken var i 21, vilken regel matrisen följde. Lägg tio sekunder på att förstå varför.</p></div>
+        <div><b>5</b><h3>Spela mot människor</h3><p>Allianser, förhandling och att läsa ansikten går inte att träna mot en dator. Spela Lögnartärning, Svart & Vitt och Indiansk poker på riktigt med familj och vänner.</p></div>
       </div>
+    </div>
+  </div>
+  <div class="regw" id="regler">
+    <div class="wrap">
+      <h2 class="sec">Regler för alla spel</h2>
+      <p class="lead">Samma genomgång visas innan varje match och finns under "Regler" medan du spelar.</p>
+      <div id="reglist"></div>
     </div>
   </div>
 </section>
@@ -82,11 +80,31 @@
 <section id="play" hidden></section>
 </main>
 
-<footer><div class="wrap">Ett fanprojekt med egna spel, inspirerat av koreanska strategi-gameshows. Allt sparas bara i din webbläsare.</div></footer>
+<footer><div class="wrap">Ett fanprojekt med egna spel, inspirerat av koreanska strategi-gameshows. Allt sparas bara i din webbläsare. Flaggor: <a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT).</div></footer>
 
 <script src="js/core.js"></script>
+<script src="js/flagdata.js"></script>
 <script src="js/flaggor.js"></script>
 <script src="js/skillnad.js"></script>
+<script src="js/poker.js"></script>
+<script src="js/sekvens.js"></script>
+<script src="js/rektanglar.js"></script>
+<script src="js/blixt.js"></script>
+<script src="js/magisk.js"></script>
+<script src="js/ekvation.js"></script>
+<script src="js/rotation.js"></script>
+<script src="js/omok.js"></script>
+<script src="js/svartvitt.js"></script>
+<script src="js/hapgyul.js"></script>
+<script src="js/indianpoker.js"></script>
+<script src="js/liarsdice.js"></script>
+<script src="js/tretton.js"></script>
+<script src="js/tjugoett.js"></script>
+<script src="js/auktion.js"></script>
+<script src="js/farglank.js"></script>
+<script src="js/iqtest.js"></script>
+<script src="js/kod.js"></script>
+<script src="js/regler.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
