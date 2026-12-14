@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Djävulens Spel</title>
+<meta name="claude:search" content="En mörk, röd spelsida med hjärngympa i stil med koreanska strategi-gameshows. Man spelar exilmatcher mot datorstyrda motståndare: ett flagg-minnesspel och ett spel där man hittar fem förändringar i en bild. Poäng, eliminering, förlängning och Pieces sparas i webbläsaren.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a href="#" class="logo">Djävulens <b>Spel</b></a>
+    <div class="pieces" title="Pieces du vunnit"><span class="coin"></span><span id="pc">0</span> Pieces</div>
+  </div>
+</header>
+
+<main>
+<section id="hub">
+  <div class="hero">
+    <div class="wrap hgrid">
+      <div class="htext">
+        <h1>Välkommen till exilen.</h1>
+        <p class="lead">Minne, blick och nerver mot klockan. Spela mot datorns exilspelare. Den med lägst poäng efter tre rundor åker ut, och lika poäng avgörs i förlängning.</p>
+        <div class="lvl" role="radiogroup" aria-label="Svårighetsgrad">
+          <span>Motståndare:</span>
+          <button data-l="latt" role="radio">Lätt</button>
+          <button data-l="normal" role="radio">Normal</button>
+          <button data-l="djavulsk" role="radio">Djävulsk</button>
+        </div>
+      </div>
+      <svg class="emblem" viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <radialGradient id="moon" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ff3b3b"/><stop offset=".6" stop-color="#b3101a"/><stop offset="1" stop-color="#4a050b"/></radialGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+        <circle cx="200" cy="215" r="150" fill="url(#moon)"/>
+        <path d="M118 170 C70 130 70 60 112 22 C104 74 128 118 170 140 Z" fill="#0e0607"/>
+        <path d="M282 170 C330 130 330 60 288 22 C296 74 272 118 230 140 Z" fill="#0e0607"/>
+        <path d="M110 200 Q200 120 290 200 L290 330 Q200 390 110 330 Z" fill="#0e0607"/>
+        <g fill="#ffd9c2"><path d="M140 228 L190 246 L148 258 Z" filter="url(#glow)"/><path d="M260 228 L210 246 L252 258 Z" filter="url(#glow)"/>
+        <path d="M140 228 L190 246 L148 258 Z"/><path d="M260 228 L210 246 L252 258 Z"/></g>
+        <path d="M160 300 Q200 326 240 300" stroke="#e3242b" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h2 class="sec">Exilmatcher</h2>
+    <div class="cards">
+      <a class="card" href="#flaggor">
+        <div class="prev" id="pv-flaggor"></div>
+        <div class="cbody">
+          <h3>Flaggorna</h3>
+          <p>Tio flaggor blinkar förbi, en per sekund, tre varv. Sedan visas 25 flaggor, och många av dem är förvillande lika. Markera fem rätt.</p>
+          <p class="stat" id="st-flaggor"></p>
+          <span class="btn">Spela</span>
+        </div>
+      </a>
+      <a class="card" href="#skillnad">
+        <div class="prev" id="pv-skillnad"></div>
+        <div class="cbody">
+          <h3>Fem förändringar</h3>
+          <p>Memorera djävulens hylla i två minuter. Bilden försvinner och kommer tillbaka ändrad. Du har en minut på dig att hitta upp till fem förändringar.</p>
+          <p class="stat" id="st-skillnad"></p>
+          <span class="btn">Spela</span>
+        </div>
+      </a>
+      <div class="card soon">
+        <div class="cbody">
+          <h3>Fler spel kommer</h3>
+          <p>Här hamnar nästa match. Varje spel är en egen fil i mappen <code>js/</code>, så det är lätt att lägga till fler.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="play" hidden></section>
+</main>
+
+<footer><div class="wrap">Ett fanprojekt med egna spel, inspirerat av koreanska strategi-gameshows. Allt sparas bara i din webbläsare.</div></footer>
+
+<script src="js/core.js"></script>
+<script src="js/flaggor.js"></script>
+<script src="js/skillnad.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
